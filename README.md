@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aras 👋
 
-<!--
-**zeriths41/zeriths41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer focused on **AI, open source, and building useful software**.
 
-Here are some ideas to get you started:
+I'm learning by building projects, exploring new technologies, and contributing to the developer community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm focused on
+- Exploring AI-powered applications and developer tools
+- Learning and building with modern JavaScript and TypeScript
+- Improving my skills through real-world projects
+- Getting involved in open-source development
+
+### 🛠️ Technologies
+- JavaScript
+- TypeScript
+- React
+- Node.js
+
+### 🌱 Currently
+- Learning, experimenting, and building
+- Exploring open-source projects to contribute to
+- Improving my software engineering skills
+
+### 🤝 Let's connect
+I'm always interested in learning from others, collaborating, and contributing to meaningful projects.
