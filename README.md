@@ -50,7 +50,7 @@ My GitHub is where I'll document that process — from small experiments to larg
 
 [![GitHub](https://img.shields.io/badge/GitHub-zeriths41-181717?style=flat-square&logo=github)](https://github.com/zeriths41)
 
-![Discord](https://img.shields.io/badge/Discord-zeriths_-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-zeriths__-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 ---
 
