@@ -1,66 +1,57 @@
-# Hey, I'm Aras! 👋
+# Aras / zeriths41
 
-### Aspiring Developer | AI & Open Source Enthusiast
+**Curious mind. Building things. Learning in public.**
 
-I'm learning, building, and exploring the world of software development.  
-Interested in creating useful applications, exploring AI, and contributing to open-source projects.
+I'm an aspiring software developer interested in the intersection of **AI, web technologies, and open source**.
 
----
-
-## 🚀 Featured Projects
-
-I'm currently working on building projects and improving my development skills.
-
-| Project | Description | Stack |
-|---|---|---|
-| Coming Soon | My first project is in progress. | JavaScript |
-| Coming Soon | Exploring AI-powered applications. | TypeScript |
-| Coming Soon | Learning modern web development. | React, Node.js |
+I enjoy experimenting with ideas, figuring out how things work, and turning what I learn into working software.
 
 ---
 
-## 🛠️ Technical Skills
+### ⚡ My Current Toolkit
 
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-
-**Frameworks & Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-## 🌱 Open Source Focus
+### 🧭 What I'm Exploring
 
-- Learning how to contribute to open-source projects.
-- Building practical and useful software.
-- Exploring AI and developer tools.
-- Improving code quality and problem-solving skills.
-- Collaborating with other developers.
-
----
-
-## 🤝 Contributing
-
-I'm at the beginning of my open-source journey and excited to learn from the community.
-
-I'm open to collaboration, feedback, and beginner-friendly open-source contributions.
+- AI-powered applications and practical AI tools
+- Modern JavaScript and TypeScript development
+- Backend fundamentals and API design
+- Writing cleaner, more maintainable code
+- How real-world open-source projects are built
 
 ---
 
-## 📊 GitHub Activity
+### 🔬 From Learning to Building
 
-I'm building my GitHub journey one commit at a time.
+I believe the best way to improve is to build, break things, and understand why they broke.
+
+My GitHub is where I'll document that process — from small experiments to larger projects and, eventually, meaningful contributions to open source.
 
 ---
 
-## 🌐 Connect
+### 🫱🏻‍🫲🏼 Open to
 
-- GitHub: [@zeriths41](https://github.com/zeriths41)
+- Beginner-friendly open-source contributions
+- Collaborating on interesting ideas
+- Constructive feedback and code reviews
+- Learning from experienced developers
 
-**Always learning. Always building.** 🚀
+---
+
+### 📡 Find Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-zeriths41-181717?style=flat-square&logo=github)](https://github.com/zeriths41)
+
+![Discord](https://img.shields.io/badge/Discord-zeriths_-5865F2?style=flat-square&logo=discord&logoColor=white)
+
+---
+
+<sub>Made with curiosity, patience, and a lot of debugging.</sub>
